@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | WanderWise Travel Recommendations</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="index.html"><span aria-hidden="true">✈</span> WanderWise</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html" class="active">Contact Us</a>
+        </div>
+        <form id="searchForm" class="nav-search" role="search" aria-label="Search travel recommendations">
+          <input id="searchInput" type="search" name="search" placeholder="Search beaches, temples, countries..." aria-label="Search destinations" autocomplete="off" />
+          <button id="searchBtn" type="submit" class="btn btn-search">Search</button>
+          <button id="clearBtn" type="button" class="btn btn-clear">Clear</button>
+        </form>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-intro">
+        <p class="eyebrow">CONTACT US</p>
+        <h1>We would love to hear from you.</h1>
+        <p>
+          Have a destination suggestion, a correction, or a partnership question? Send us a
+          message using the email form below, or reach the WanderWise team through the contact
+          details on this page. We usually reply within two business days.
+        </p>
+      </section>
+
+      <section class="contact-layout">
+        <div class="contact-card">
+          <h2>Contact information</h2>
+          <p><strong>Email:</strong> <a href="mailto:hello@wanderwise-travel.example">hello@wanderwise-travel.example</a></p>
+          <p><strong>Phone:</strong> +62 24 555 0198</p>
+          <p><strong>Office:</strong> Jl. Pemuda No. 88, Semarang, Central Java, Indonesia</p>
+          <p><strong>Hours:</strong> Monday–Friday, 09:00–17:00 WIB</p>
+          <p><strong>Social:</strong> @wanderwise.travel</p>
+        </div>
+
+        <div class="contact-card">
+          <h2>Send us an email</h2>
+          <form id="contactForm" action="mailto:hello@wanderwise-travel.example" method="post" enctype="text/plain">
+            <label for="contactName">Your name</label>
+            <input id="contactName" name="name" type="text" placeholder="Deris Firmansyah" required />
+
+            <label for="contactEmail">Your email address</label>
+            <input id="contactEmail" name="email" type="email" placeholder="you@example.com" required />
+
+            <label for="contactSubject">Subject</label>
+            <input id="contactSubject" name="subject" type="text" placeholder="Destination suggestion" required />
+
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" name="message" rows="5" placeholder="Tell us how we can help..." required></textarea>
+
+            <button type="submit" class="btn btn-primary btn-send">Send Email</button>
+          </form>
+          <p id="contactStatus" class="form-status" role="status"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2027 WanderWise Travel Recommendations · Built for the IBM JavaScript Programming Essentials final project.</p>
+    </footer>
+  </body>
+</html>

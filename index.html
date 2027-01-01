@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WanderWise Travel Recommendations</title>
+    <meta name="description" content="Travel recommendations for beaches, temples, and countries curated by WanderWise." />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="index.html"><span aria-hidden="true">✈</span> WanderWise</a>
+        <div class="nav-links">
+          <a href="index.html" class="active">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <form id="searchForm" class="nav-search" role="search" aria-label="Search travel recommendations">
+          <input id="searchInput" type="search" name="search" placeholder="Search beaches, temples, countries..." aria-label="Search destinations" autocomplete="off" />
+          <button id="searchBtn" type="submit" class="btn btn-search">Search</button>
+          <button id="clearBtn" type="button" class="btn btn-clear">Clear</button>
+        </form>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">CURATED TRAVEL GUIDE</p>
+          <h1>Find your next unforgettable destination.</h1>
+          <p class="hero-text">
+            Welcome to WanderWise! Explore hand-picked beaches, historic temples, and inspiring
+            countries from across Asia. Use the search bar to discover destinations by category,
+            compare photos, and plan a trip that matches your travel style.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#results">Start Exploring</a>
+            <button class="chip" type="button" data-query="beach">beach</button>
+            <button class="chip" type="button" data-query="temple">temple</button>
+            <button class="chip" type="button" data-query="country">country</button>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Featured destination preview">
+          <img src="images/kuta_1.jpg" alt="Sunset over Kuta Beach in Bali" />
+          <div class="hero-caption">
+            <strong>Trending now</strong>
+            <span>Kuta Beach · Bali, Indonesia</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="results" class="results-section" aria-live="polite">
+        <div class="results-head">
+          <div>
+            <p class="eyebrow">TRAVEL RECOMMENDATIONS</p>
+            <h2 id="resultsTitle">Search for your next adventure</h2>
+          </div>
+          <p id="resultsMeta" class="results-meta">Try searching for “beach”, “temple”, or “country”.</p>
+        </div>
+        <div id="resultsGrid" class="results-grid"></div>
+        <div id="emptyState" class="empty-state">
+          <span aria-hidden="true">🧭</span>
+          <p>Enter a keyword above to see curated places with photos.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2027 WanderWise Travel Recommendations · Built for the IBM JavaScript Programming Essentials final project.</p>
+    </footer>
+  </body>
+</html>

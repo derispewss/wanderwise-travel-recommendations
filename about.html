@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | WanderWise Travel Recommendations</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="index.html"><span aria-hidden="true">✈</span> WanderWise</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html" class="active">About Us</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <form id="searchForm" class="nav-search" role="search" aria-label="Search travel recommendations">
+          <input id="searchInput" type="search" name="search" placeholder="Search beaches, temples, countries..." aria-label="Search destinations" autocomplete="off" />
+          <button id="searchBtn" type="submit" class="btn btn-search">Search</button>
+          <button id="clearBtn" type="button" class="btn btn-clear">Clear</button>
+        </form>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-intro">
+        <p class="eyebrow">ABOUT WANDERWISE</p>
+        <h1>We make destination research simple, visual, and trustworthy.</h1>
+        <p>
+          WanderWise is a travel recommendation company founded in 2024 by a small team of
+          travelers, writers, and web developers. Our mission is to help people discover
+          destinations that match their interests through concise guides and carefully selected
+          photography. Every recommendation is reviewed for accuracy, cultural respect, and
+          practical travel value before it is published.
+        </p>
+      </section>
+
+      <section class="info-grid">
+        <article class="info-card">
+          <h2>What we do</h2>
+          <p>
+            We curate destination collections for beaches, temples, and countries. Each entry
+            includes two photographs, a short overview, and helpful context so travelers can
+            compare options quickly. Our editorial team focuses on Indonesia and Asia-Pacific
+            destinations first, then expands to other regions.
+          </p>
+        </article>
+        <article class="info-card">
+          <h2>Our values</h2>
+          <ul>
+            <li><strong>Accuracy:</strong> verify location names, accessibility notes, and local etiquette.</li>
+            <li><strong>Respect:</strong> celebrate local culture and protect natural and heritage sites.</li>
+            <li><strong>Clarity:</strong> write practical descriptions without hype or hidden promotions.</li>
+            <li><strong>Accessibility:</strong> keep pages fast, readable, and usable on any device.</li>
+          </ul>
+        </article>
+        <article class="info-card wide">
+          <h2>Guidance and instructions for team members</h2>
+          <ol>
+            <li>Research each destination using at least two reliable sources before adding it to the collection.</li>
+            <li>Use only images that are licensed for reuse and record the source and attribution in the content tracker.</li>
+            <li>Keep every recommendation to two strong images and a short, factual description of 35–60 words.</li>
+            <li>Follow the existing page structure, heading order, and search keywords so the website stays consistent.</li>
+            <li>Test the search feature for the terms “beach”, “temple”, and “country” before publishing any update.</li>
+            <li>Reply to contact-form inquiries within two business days and escalate safety concerns to the team lead.</li>
+            <li>Commit changes with a clear message, open a pull request, and request one teammate review before merging.</li>
+          </ol>
+        </article>
+      </section>
+
+      <section class="team-strip">
+        <h2>Our team</h2>
+        <div class="team-grid">
+          <div class="team-card"><span>DF</span><h3>Deris Firmansyah</h3><p>Web Developer &amp; Content Curator</p></div>
+          <div class="team-card"><span>AR</span><h3>Ayu Rahma</h3><p>Destination Researcher</p></div>
+          <div class="team-card"><span>BP</span><h3>Bima Pratama</h3><p>Photography &amp; Editorial Review</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2027 WanderWise Travel Recommendations · Built for the IBM JavaScript Programming Essentials final project.</p>
+    </footer>
+  </body>
+</html>
